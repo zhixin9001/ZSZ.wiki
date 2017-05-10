@@ -5,4 +5,10 @@ here is the test for block element
 >blockquotes
 [s](s)    
 
-    string s=s
+    string s=s    
+
+***
+
+sdf
+***
+sdf
